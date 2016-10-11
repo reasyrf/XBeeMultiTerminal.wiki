@@ -1,0 +1,1 @@
+[Supported Hardware Configurations](Supported_Hardware_Configurations)
